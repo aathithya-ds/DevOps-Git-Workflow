@@ -1,2 +1,2 @@
 DevOps Git Workflow
-Original content for conflict demonstration.
+Updated content from Branch B.
