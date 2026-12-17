@@ -1,0 +1,47 @@
+# 🚀 DevOps Git Workflow Project
+
+## 📌 About the Project
+This project demonstrates a professional Git and GitHub workflow used in software development teams. It focuses on version control, branching strategies, pull requests, code reviews, and merge conflict resolution.
+
+## 🎯 Objectives
+- 🔹 Understand Git version control.
+- 🌿 Create and manage feature branches.
+- 🔄 Work with Pull Requests (PRs).
+- 👀 Perform code reviews.
+- 🛠️ Create and resolve merge conflicts.
+- 📚 Maintain a clean Git history.
+
+## 🧰 Tools Used
+- Git
+- GitHub
+- GitHub Pull Requests
+- Markdown
+
+## 🌳 Branching Strategy
+- `main` – Stable production branch.
+- `feature/readme-update` – README improvements.
+- `feature/git-documentation` – Git workflow documentation.
+- `feature/html-page` – HTML project page.
+
+## 🔄 Project Workflow
+1. 🌱 Create feature branches.
+2. ✍️ Make changes and commit them.
+3. 📩 Open Pull Requests.
+4. 🔍 Review the changes.
+5. ✅ Merge approved Pull Requests.
+6. ⚔️ Create and resolve a merge conflict.
+
+## 🏆 Learning Outcomes
+Through this project, I gain practical experience in:
+- Git branching and version control.
+- GitHub collaboration.
+- Pull Request management.
+- Code review practices.
+- Merge conflict resolution.
+
+## 🎓 Internship
+**EdVyro – DevOps Internship**
+
+---
+
+⭐ *Learning DevOps through hands-on practice and real-world Git workflows.*
