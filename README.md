@@ -42,6 +42,14 @@ Through this project, I gain practical experience in:
 ## 🎓 Internship
 **EdVyro – DevOps Internship**
 
----
+## 🌿 Feature Branch Workflow
+
+This section was added using the feature/readme-update branch.
+
+### Benefits of Feature Branching
+- Keeps the main branch stable.
+- Allows developers to work independently.
+- Makes code review easier.
+- Supports safe collaboration.
 
 ⭐ *Learning DevOps through hands-on practice and real-world Git workflows.*
