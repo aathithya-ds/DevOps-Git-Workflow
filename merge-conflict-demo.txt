@@ -1,2 +1,2 @@
 DevOps Git Workflow
-Updated content from Branch B.
+Final content after resolving the merge conflict.
