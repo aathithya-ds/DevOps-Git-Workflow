@@ -1,0 +1,2 @@
+DevOps Git Workflow
+Original content for conflict demonstration.
