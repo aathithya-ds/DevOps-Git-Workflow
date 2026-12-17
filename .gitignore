@@ -1,0 +1,20 @@
+
+# 💻 System files
+.DS_Store
+Thumbs.db
+
+# 🛠️ IDE files
+.vscode/
+.idea/
+
+# 📂 Temporary files
+*.tmp
+*.log
+
+# 🔐 Environment files
+.env
+
+# 🐍 Python files
+__pycache__/
+*.pyc
+venv/
