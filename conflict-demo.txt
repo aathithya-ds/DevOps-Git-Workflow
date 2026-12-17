@@ -1,2 +1,2 @@
 DevOps Git Workflow Project
-This content is updated from Branch A.
+This content is updated from Branch B.
