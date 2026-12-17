@@ -19,3 +19,5 @@ def divide(a, b):
 
 def is_even(number):
     return number % 2 == 0
+
+def broken_function(
