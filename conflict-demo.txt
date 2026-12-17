@@ -1,1 +1,2 @@
-This is the original content from Branch A.
+DevOps Git Workflow Project
+This content is updated from Branch A.
