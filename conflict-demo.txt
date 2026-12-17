@@ -1,0 +1,3 @@
+DevOps Git Workflow Project
+This file is created to demonstrate merge conflict resolution.
+Original content in main branch.
