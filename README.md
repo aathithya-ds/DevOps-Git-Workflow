@@ -52,4 +52,22 @@ This section was added using the feature/readme-update branch.
 - Makes code review easier.
 - Supports safe collaboration.
 
+## ⚔️ Merge Conflict Resolution
+
+A merge conflict was intentionally created between two feature branches:
+- `conflict-test-a`
+- `conflict-test-b`
+
+### Steps Followed
+1. Created two feature branches from `main`.
+2. Modified the same line in `merge-conflict-demo.txt` differently in both branches.
+3. Created Pull Requests for both branches.
+4. Merged Branch A into `main`.
+5. Created a merge conflict when merging Branch B.
+6. Resolved the conflict by keeping the final content.
+7. Successfully merged Branch B into `main`.
+
+### Final Result
+The merge conflict was successfully resolved using Git command-line tools and GitHub Pull Requests.
+
 ⭐ *Learning DevOps through hands-on practice and real-world Git workflows.*
