@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-
-=======
 import os
 from flask import Flask, jsonify
 
@@ -8,7 +5,6 @@ app = Flask(__name__)
 
 
 # Calculator functions
->>>>>>> 082a522 (Add Docker containerization with PostgreSQL)
 def add(a, b):
     return a + b
 
@@ -29,8 +25,6 @@ def divide(a, b):
 
 def is_even(number):
     return number % 2 == 0
-<<<<<<< HEAD
-=======
 
 
 # Database connection
@@ -46,7 +40,6 @@ def get_db_connection():
     )
 
 
-# Home page
 @app.route("/")
 def home():
     return jsonify({
@@ -55,7 +48,6 @@ def home():
     })
 
 
-# Database health check
 @app.route("/health")
 def health():
     try:
@@ -78,4 +70,3 @@ def health():
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
->>>>>>> 082a522 (Add Docker containerization with PostgreSQL)
