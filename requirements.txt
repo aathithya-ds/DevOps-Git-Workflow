@@ -1,9 +1,4 @@
-
 pytest
 flake8
-<<<<<<< HEAD
-=======
-
 Flask
 psycopg[binary]
->>>>>>> 082a522 (Add Docker containerization with PostgreSQL)
